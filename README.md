@@ -9,8 +9,7 @@ I'm a **B.Tech student** passionate about building scalable web applications and
 - **Currently Learning:** Quantum Computing (Qiskit) & Machine Learning
 
 ### 🚀 Projects
-- **[Land Management System](https://github.com/DSNPIYUSH/Land-Management-System):** A modular web portal for administrative land data.
-- **[University DBMS Portal](https://github.com/DSNPIYUSH/University-DBMS):** ER Diagrams and SQL normalization for academic systems.
+- **[Land Management System](https://github.com/DSNPIYUSH/Land_Management):** A modular web portal for administrative land data.
 
 ### 📫 Connect with me
 - **LinkedIn:** [https://www.linkedin.com/in/sainagapiyushdogiparthi/]
