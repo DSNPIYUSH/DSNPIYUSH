@@ -4,18 +4,20 @@ I'm a **B.Tech student** passionate about building scalable web applications and
 
 ### 🛠 Tech Stack
 
-- **Frontend:** HTML, Tailwind CSS, JavaScript
+- **Frontend:**
+- **Web Development:** HTML, Tailwind CSS, JavaScript
+- **Programming Languages:** C, C++, Java, Python (Basic)
 - **Backend/DB:** SQL, Database Design (ER Diagrams)
 - **Tools:** Git, Vercel, VS Code
 - **Currently Learning:** Quantum Computing (Qiskit) & Machine Learning
 
 ### 🚀 Projects
 
-- **[Land Management System](https://github.com/DSNPIYUSH/Land_Management):** A modular web portal for administrative land data.
+- **[Land Management System](https://land-management-five.vercel.app/):** A modular web portal for administrative land data.
 - *   Developed a responsive, modular web application using HTML5, Tailwind CSS, and JavaScript to streamline land record management and portal navigation.
 - *   Designed a clean, intuitive user interface featuring structured layouts, optimized profile navigation, and dynamic content drops.
 - *   Utilized version control via Git and deployed the front-end application on Vercel for continuous integration and hosting.
-- **City Bus Navigation System**[cite: 1]
+- **City Bus Navigation System**
 - *   Conducted research and engineered a conceptual routing model to optimize urban public transportation paths and improve passenger accessibility
 ### **Leadership & Volunteering**
 
