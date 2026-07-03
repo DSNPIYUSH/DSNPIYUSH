@@ -1,4 +1,4 @@
-# Hi there, I'm Sai Naga Piyush! 👋
+# Hi there, I'm Sai Naga Piyush! 
 
 I'm a **B.Tech student** passionate about building scalable web applications and exploring the intersection of **AI and Database Management**. 
 
@@ -11,7 +11,7 @@ I'm a **B.Tech student** passionate about building scalable web applications and
 - **Tools:** Git, Vercel, VS Code
 - **Currently Learning:** Quantum Computing (Qiskit) & Machine Learning
 
-### 🚀 Projects
+###  Projects
 
 - **[Land Management System](https://land-management-five.vercel.app/):** A modular web portal for administrative land data.
 - *   Developed a responsive, modular web application using HTML5, Tailwind CSS, and JavaScript to streamline land record management and portal navigation.
@@ -25,7 +25,7 @@ I'm a **B.Tech student** passionate about building scalable web applications and
 *   Dedicated a year to teaching foundational Mathematics to 8th-grade students, implementing interactive learning methodologies to improve academic engagement.
 *   Built strong, trusted mentorship relationships with children in institutional care to foster long-term personal and academic growth.
 *   Selected for the MAD Leadership Program and actively participated in community fundraising initiatives, earning recognition for driving social impact.
-### 📫 Connect with me
+###  Connect with me
 - **LinkedIn:** [https://www.linkedin.com/in/sainagapiyushdogiparthi/]
 - **Email:** [dsnpiyush06@gmail.com]
 - **Portfolio:** []
